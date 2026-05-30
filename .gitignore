@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Local runtime
+*.log
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Live/private journal data
+\[C\] journal_entries.json
+\[C\] journal_entries.*.json
+\[C\] journal_entries.backup-*.json
+*.backup-*.json
+attachments/
+screenshots/
+
+# Workbook binaries and local Excel lock files
+*.xlsx
+*.xlsm
+*.xls
+~$*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
